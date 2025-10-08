@@ -22,7 +22,8 @@ class SearchBar extends StatelessWidget {
                               context,
                               MaterialPageRoute(
                                 builder: (context) => HomePage(),
-                              ));
+                              ),
+                          );
                         },
                         child: Icon(
                           CupertinoIcons.back,

@@ -1,8 +1,9 @@
 import 'package:flutter/material.dart';
-import 'package:furniture_demo/chair.dart';
 import 'package:furniture_demo/chair_page.dart';
 import 'package:furniture_demo/home_page.dart';
 import 'package:furniture_demo/search_bar.dart';
+
+import 'chair2.dart';
 
 void main() {
   runApp(const MyApp());
